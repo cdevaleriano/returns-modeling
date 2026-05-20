@@ -1,4 +1,4 @@
-# README
+# OVERVIEW
 A synthetic data generator for modeling end-to-end reverse logistics operations, including customer returns, multi-tier hub processing, and event-based item flows through a supply chain network.
 
 # GENERATED DATASETS
